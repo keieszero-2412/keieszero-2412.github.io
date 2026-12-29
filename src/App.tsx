@@ -178,7 +178,7 @@ const Hero = () => {
             <p {...fade(isVisible, 0.1)} className="font-display mb-4 text-[32px] font-semibold tracking-tight text-white md:text-[40px] lg:text-[44px]">Khánh Trần</p>
             <p {...fade(isVisible, 0.2)} className="font-mono text-xs text-[#BDEFF5] md:text-sm">Data Analysis, AI &amp; Front-end Development</p>
           </div>
-          <span className="hidden md:block" aria-hidden="true" />
+          <img src="/khanh-tran.jpg" alt="Khánh Trần" width={380} height={380} style={{ animationDelay: '0.2s' }} className={`${isVisible ? 'animate-fade-in-up' : 'opacity-0'} order-first h-32 w-32 shrink-0 rounded-full object-cover shadow-lg md:order-none md:h-44 md:w-44`} />
         </div>
         <div className="mt-12 grid gap-10 md:grid-cols-2 md:gap-16">
           <div className="flex flex-col">
