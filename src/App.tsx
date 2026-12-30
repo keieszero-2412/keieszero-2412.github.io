@@ -379,7 +379,6 @@ const CertificationsSection = () => {
     ['Foundations: Data, Data, Everywhere', 'Google', '08/2026'],
     ['Foundations of Cybersecurity', 'Google', '08/2026'],
     ['Top 6 · SEA Quantathon', 'Competition achievement', '2026'],
-    ['Top 25 · Naver AI Hackathon', 'Competition achievement', '2025'],
   ]
   const awards = [
     ['A Scholarship · Foreign Trade University', 'Academic achievement', ''],
